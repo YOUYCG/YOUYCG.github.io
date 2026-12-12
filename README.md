@@ -20,3 +20,10 @@
 在仓库根目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，打开 [本地首页](http://127.0.0.1:8080/)。访问 `/post/blog/` 检查旧文章，访问 `/#projects` 检查项目入口。
 
 仓库同时保留早期 Hugo 配置、文章源文件与静态归档。重新生成 Hugo 站点时请先输出到独立目录，避免覆盖手工维护的首页。自定义域名见 [CNAME](./CNAME)。
+
+## 历史子模块
+
+以下两个 Git 指针在旧版本中没有配套的 `.gitmodules` 地址，且当前静态页面不依赖它们。保留原始引用供归档查询。
+
+- `YOUYCG.github.io` · `4045065b8217529504314480844b2d024c31fdff`
+- `themes/hugo-future-imperfect-slim` · `e1abfe88d1ae56da37977936c0994085486be8e6`
