@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>YOUYCG · 项目与随笔</title>
   <meta name="description" content="YOUYCG 的个人博客，收录 AI 应用、影音工具、机器学习实验和生活随笔。">
+  <link rel="canonical" href="https://blog1.youycg.site/">
   <link rel="alternate" type="application/rss+xml" title="You 的博客" href="/index.xml">
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/assets/notes.css">
@@ -37,7 +38,14 @@
           <button type="button" data-filter="tools" aria-pressed="false">日常工具</button>
         </div>
       </div>
-      <span class="sr" role="status" id="result"></span>
+      <div id="finder" hidden role="search" aria-label="精选项目">
+        <label for="query"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span class="sr">搜索项目名称、简介或技术栈</span></label>
+        <input type="search" id="query" placeholder="搜索项目、简介或技术栈" autocomplete="off">
+        <span role="status" id="result" aria-atomic="true"></span>
+      </div>
+      <div hidden id="empty"><p>没有匹配的项目，试试其他关键词或分类。</p>
+        <button id="reset" type="button">显示全部项目</button>
+      </div>
       <ul class="projects">
         <li data-group="ai">
           <a href="https://github.com/YOUYCG/YOUAI">

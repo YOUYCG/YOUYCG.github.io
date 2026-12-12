@@ -61,3 +61,46 @@ footer.wrap{margin-top:64px;padding:28px 0;gap:16px;border-top:1px solid var(--l
 }
 @media(max-width:360px){.brand svg{display:none}nav{gap:8px}}
 @media(prefers-reduced-motion:reduce){.projects a:hover{transform:none}.projects a{transition:none}}
+/* Project search */
+#finder{display:flex;align-items:center;gap:10px;padding:0 16px;margin-bottom:20px;border:1px solid var(--line);background:var(--card);border-radius:14px;color:var(--copy)}
+#finder label{display:flex;color:var(--link)}
+#query{font:inherit;flex:1;min-width:0;width:0;padding:11px 0;color:var(--ink);background:transparent;border:0;outline:0}
+#query::placeholder{color:var(--copy);opacity:1}
+#finder:focus-within{outline:2px solid var(--link);outline-offset:2px}
+#result{font-size:.875rem;white-space:nowrap}
+#empty{padding:32px 16px;text-align:center;background:var(--card);border-radius:18px}
+#reset,.action{padding:9px 16px;background:var(--tint);color:var(--link);border-radius:10px;font-weight:600}
+#reset{margin-top:14px}
+.archive,nav{flex-wrap:wrap}
+.name{overflow-wrap:anywhere}
+@media(max-width:420px){
+  #finder{padding-inline:10px;gap:6px}
+  #choices button{min-height:44px;padding-inline:8px}
+  #theme{height:38px;width:38px}
+  #result{font-size:.8125rem}
+}
+
+/* Archive and article */
+.reading{max-width:760px;min-height:56vh;padding-top:clamp(24px,6vw,72px);overflow-wrap:anywhere}
+.reading h1{font-size:clamp(1.9rem,4vw,2.75rem)}
+.reading h2{font-size:1.25rem}
+.crumb,.byline,.bio p,.topic span,details p{color:var(--copy)}
+.crumb{font-size:.9375rem;gap:12px;margin-bottom:20px}
+.topic,.bio{display:flex;gap:20px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.topic{align-items:center;justify-content:space-between}
+.topic:hover{border-color:var(--link)}
+.bio{align-items:start;margin-top:56px}
+.bio img{border-radius:50%}
+.bio .archive{margin-top:8px}
+.kicker,.story a,summary{color:var(--link)}
+.story{background:var(--paper);padding-block:8px;line-height:1.9}
+.story p,.story .archive,details p{margin-bottom:14px}
+.story h2{margin:28px 0 12px;scroll-margin-top:20px}
+.story p a{text-decoration:underline;text-underline-offset:.22em}
+.cover,.qr{display:block;height:auto;border-radius:14px;max-width:100%;margin:24px auto}
+.cover{max-height:420px;object-fit:contain}
+.qr{max-width:min(100%,260px)}
+details{border-block:1px solid var(--line);margin:36px 0;padding-block:12px}
+summary{cursor:pointer;font-weight:600;padding-block:8px}
+blockquote{margin:16px 0;border-left:3px solid var(--line);padding-left:16px}
+@media(max-width:420px){.bio{padding:16px;gap:12px}.bio img{width:36px;height:36px}}
