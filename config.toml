@@ -1,4 +1,4 @@
-baseURL = "http://youycg.tk/"
+baseURL = "https://blog1.youycg.site/"
 languageCode = "zh-Hans"
 defaultContentLanguage = "zh"
 title = "You 的博客"
@@ -28,7 +28,7 @@ hasCJKLanguage = true
   linkColor = "seagreen"
 
   author = "You"
-  description = "You 的生活记录～"
+  description = "YOUYCG 的项目、技术笔记与生活随笔"
   avatar = "/me/ycg.jpg"
   motto = "你只顾一路狂奔，追风赶月莫停留，平荒尽处是春山"
   categoriesLimitInHeader = 6
@@ -39,7 +39,7 @@ hasCJKLanguage = true
   utterancesRepo = "YOUYCG.github.io"
   
   email = "youycgchenguang@gmail.com"
-  twitter = "YCGYOU"
+  twitter = "coolycg"
   github = "YOUYCG"
   wechat = "YOUYCG"
 
